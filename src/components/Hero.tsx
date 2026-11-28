@@ -1,4 +1,5 @@
-import { ArrowRight, Mail, MapPin, Zap } from 'lucide-react'
+import { ArrowRight, Mail, MapPin,  } from 'lucide-react'
+// import {Zap} from 'lucide-react'
 
 const Hero = () => {
   return (
