@@ -48,7 +48,7 @@ const Hero = () => {
             <div className="flex flex-wrap gap-6 text-sm text-slate-400">
               <div className="flex items-center space-x-2">
                 <MapPin size={16} className="text-cyan-400" />
-                <span>Deoghar, Jharkhand, India</span>
+                <span>Kestopur, Kolkata, WB, India</span>
               </div>
               <div className="flex items-center space-x-2">
                 <span className="text-cyan-400">•</span>

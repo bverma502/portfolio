@@ -47,7 +47,7 @@ const Contact = () => {
 
               <div className="flex flex-col items-center space-y-3 p-4 rounded-lg">
                 <MapPin className="text-cyan-400" size={24} />
-                <span className="text-sm text-slate-400">Deoghar, India</span>
+                <span className="text-sm text-slate-400">Kestopur, Kolkata, India</span>
               </div>
 
               <a
